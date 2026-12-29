@@ -3,7 +3,7 @@
 | Metric | Value |
 |---|---|
 | Modules scanned | 1 |
-| Median scan time / module | 0.49 ms |
+| Median scan time / module | 0.37 ms |
 | Total misconfigs detected | 8 |
-| Last updated (UTC) | 2026-12-28T13:46:10+00:00 |
+| Last updated (UTC) | 2026-12-29T13:11:36+00:00 |
 
